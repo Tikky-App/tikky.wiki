@@ -2,13 +2,13 @@
 
 | Phase                       | Task Description                                     | Milestone                     |
 |-----------------------------|-----------------------------------------------------|-------------------------------|
-| **Phase 1: Foundation**     | Set up project structure                             | Project initialized           |
-|                             | Initialize SvelteKit project                         |                               |
-|                             | Configure TypeScript and Vite                       |                               |
+| **Phase 1: Foundation**     | Set up project structure ✅                            | Project initialized           |
+|                             | Initialize SvelteKit project ✅                        |                               |
+|                             | Configure TypeScript and Vite ✅                      |                               |
 |                             | Integrate Appwrite Cloud                             |                               |
 |                             | Set up Appwrite instance                             |                               |
 |                             | Implement authentication (sign-up, login)           |                               |
-|                             | Set up github repository branches and security      |                                |
+|                             | Set up github repository branches and security ✅      |                                |
 | **Phase 2: Core Features Development** | Develop support for organizations                      | Core features completed       |
 |                             | Create organization management features              |                               |
 |                             | Develop project and task creation features           |                               |
