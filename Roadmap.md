@@ -8,6 +8,7 @@
 |                             | Integrate Appwrite Cloud                             |                               |
 |                             | Set up Appwrite instance                             |                               |
 |                             | Implement authentication (sign-up, login)           |                               |
+|                             | Set up github repository branches and security      |                                |
 | **Phase 2: Core Features Development** | Develop support for organizations                      | Core features completed       |
 |                             | Create organization management features              |                               |
 |                             | Develop project and task creation features           |                               |
